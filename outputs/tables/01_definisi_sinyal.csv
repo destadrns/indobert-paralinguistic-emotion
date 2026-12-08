@@ -1,0 +1,7 @@
+Sinyal,Cara menghitung,Pola regex,Contoh yang cocok,Contoh yang tidak cocok
+Kata kapital penuh,jumlah kata minimal 4 huruf yang semua hurufnya kapital,"\b[A-Z]{4,}\b",barang JELEK,"COD, USB, barang Jelek"
+Tanda seru tunggal,"jumlah tanda ""!"" yang tidak bersebelahan dengan ""!"" lain",(?<!!)!(?!!),mantap!,mantap!!!
+Tanda seru bertumpuk,"jumlah deretan dua ""!"" atau lebih","!{2,}",mantap!!!,mantap!
+Tanda tanya tunggal,"jumlah tanda ""?"" yang tidak bersebelahan dengan ""?"" lain",(?<!\?)\?(?!\?),kok rusak?,kok rusak??
+Tanda tanya bertumpuk,"jumlah deretan dua ""?"" atau lebih","\?{2,}",kok rusak??,kok rusak?
+Huruf berulang,jumlah potongan teks (dipisah spasi) yang mengandung satu huruf diulang 3 kali atau lebih,"([A-Za-z])\1{2,}",kecewaaa,"kecewa, kecewaa"

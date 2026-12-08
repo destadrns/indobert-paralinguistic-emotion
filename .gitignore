@@ -1,0 +1,18 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Dataset mentah & bobot model berukuran besar
+data/raw/*.csv
+models/
+*.safetensors
+*.pt
+*.bin
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/

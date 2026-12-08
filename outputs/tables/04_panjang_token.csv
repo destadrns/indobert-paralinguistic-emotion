@@ -1,0 +1,8 @@
+,kolom,median,persentil_99,maksimum
+baseline,teks,18.0,105.0,256
+paralinguistik,teks_bertanda,18.0,109.0,280
+hanya_kapital,teks_kapital,18.0,108.27999999999975,273
+hanya_seru,teks_seru,18.0,105.0,256
+hanya_seru_tumpuk,teks_seru_tumpuk,18.0,105.0,256
+hanya_tanya,teks_tanya,18.0,105.0,256
+hanya_ulang,teks_ulang,18.0,105.0,257

@@ -1,0 +1,12 @@
+,tipe_data
+Category,str
+Product Name,str
+Location,str
+Price,int64
+Overall Rating,float64
+Number Sold,int64
+Total Review,int64
+Customer Rating,int64
+Customer Review,str
+Sentiment,str
+Emotion,str

@@ -1,0 +1,15 @@
+komponen,nilai
+konfigurasi,lr=2e-05 batch=16 dropout=0.1 wd=0.1 warmup=0 epoch=5
+lr,2e-05
+batch,16
+dropout,0.1
+weight_decay,0.1
+warmup,0.0
+max_epoch,5
+early_stopping_dipantau,loss_val
+patience,1
+f1_acuan,0.6908554246784039
+f1_berhenti_loss,0.6867972279697241
+f1_epoch_panjang,0.6789865988265107
+epoch_f1_terbaik,2
+latih_panjang,False

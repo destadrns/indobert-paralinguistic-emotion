@@ -1,0 +1,8 @@
+skenario,epoch_akhir,loss_latih_akhir,loss_val_akhir,selisih_akhir,loss_val_min,epoch_loss_val_min,kenaikan_loss_val,keyakinan_salah_akhir
+baseline,10,0.5854,0.771,0.1855,0.7645,6,0.0065,0.6476
+paralinguistik,10,0.568,0.7537,0.1857,0.7484,8,0.0053,0.6523
+hanya_kapital,10,0.571,0.7545,0.1835,0.7478,6,0.0068,0.6508
+hanya_seru,10,0.5833,0.7712,0.1879,0.7646,6,0.0065,0.6452
+hanya_seru_tumpuk,10,0.5843,0.7714,0.1871,0.7647,6,0.0067,0.6474
+hanya_tanya,10,0.585,0.7721,0.1872,0.7663,6,0.0058,0.6465
+hanya_ulang,10,0.585,0.7702,0.1852,0.7648,8,0.0055,0.6469

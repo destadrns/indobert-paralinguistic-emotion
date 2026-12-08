@@ -1,0 +1,11 @@
+komponen,nilai
+platform,Google Colab
+gpu,Tesla T4
+python,3.13.16
+torch,2.14.1+cu130
+cuda,13.0
+transformers,5.22.1
+scikit_learn,1.6.1
+pandas,2.2.3
+numpy,2.4.6
+model,indobenchmark/indobert-base-p1 (commit c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2)

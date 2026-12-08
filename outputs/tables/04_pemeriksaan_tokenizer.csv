@@ -1,0 +1,5 @@
+teks,skenario,hasil_tokenize
+BAGUS,baseline,bagus
+bagus,baseline,bagus
+[KAPITAL] BAGUS [SERU_TUMPUK] !!!,paralinguistik,[KAPITAL] | bagus | [SERU_TUMPUK] | ! | ! | !
+kok rusak [TANYA] ?,hanya_tanya,kok | rusak | [TANYA] | ?

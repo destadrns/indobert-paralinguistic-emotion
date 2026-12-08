@@ -1,0 +1,17 @@
+komponen,nilai
+perlakuan,basis
+konfigurasi,lr=2e-05 batch=16 dropout=0.1 wd=0.1 warmup=0 epoch=5
+lr,2e-05
+batch,16
+dropout,0.1
+weight_decay,0.1
+warmup,0.0
+max_epoch,5
+label_smoothing,0.0
+beku,0
+llrd,1.0
+early_stopping_dipantau,loss_val
+patience,1
+f1_acuan,0.6908554246784039
+loss_val_min,0.7117954015731811
+f1_di_min,0.6867972279697241

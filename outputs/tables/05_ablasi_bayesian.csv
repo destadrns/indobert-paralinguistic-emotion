@@ -1,0 +1,7 @@
+skenario,metrik,rata_selisih,kredibel_95_bawah,kredibel_95_atas,p_selisih_positif,p_lebih_baik,p_setara,p_lebih_buruk,keterangan
+paralinguistik,macro_f1,0.0112,0.0045,0.018,0.9978,0.6568,0.3431,0.0,df = 9; n_uji = 1055; n_latih = 4218; rho = 0.20; ROPE = ±0.01
+hanya_kapital,macro_f1,0.0099,0.0021,0.0178,0.9907,0.4938,0.506,0.0001,df = 9; n_uji = 1055; n_latih = 4218; rho = 0.20; ROPE = ±0.01
+hanya_seru,macro_f1,-0.0007,-0.0086,0.0071,0.4172,0.0063,0.981,0.0127,df = 9; n_uji = 1055; n_latih = 4218; rho = 0.20; ROPE = ±0.01
+hanya_seru_tumpuk,macro_f1,0.0005,-0.0054,0.0064,0.5754,0.0027,0.9959,0.0015,df = 9; n_uji = 1055; n_latih = 4218; rho = 0.20; ROPE = ±0.01
+hanya_tanya,macro_f1,-0.0015,-0.0086,0.0057,0.3275,0.0027,0.9852,0.0121,df = 9; n_uji = 1055; n_latih = 4218; rho = 0.20; ROPE = ±0.01
+hanya_ulang,macro_f1,-0.0019,-0.0105,0.0068,0.3191,0.0063,0.9631,0.0307,df = 9; n_uji = 1055; n_latih = 4218; rho = 0.20; ROPE = ±0.01

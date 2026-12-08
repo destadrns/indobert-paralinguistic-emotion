@@ -1,0 +1,8 @@
+skenario,rata_macro_f1,sd_macro_f1,rata_weighted_f1,sd_weighted_f1,rata_akurasi,sd_akurasi
+baseline,0.6677,0.0126,0.697,0.0129,0.6973,0.0128
+paralinguistik,0.679,0.0115,0.7054,0.012,0.7055,0.0121
+hanya_kapital,0.6777,0.012,0.7044,0.0123,0.7044,0.0126
+hanya_seru,0.667,0.0132,0.6963,0.0131,0.6968,0.0133
+hanya_seru_tumpuk,0.6682,0.0124,0.6968,0.0126,0.697,0.0129
+hanya_tanya,0.6663,0.0137,0.6958,0.014,0.6962,0.0142
+hanya_ulang,0.6659,0.0129,0.6953,0.0129,0.6957,0.0129

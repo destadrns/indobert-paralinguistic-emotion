@@ -1,0 +1,17 @@
+komponen,nilai
+perlakuan,gabungan
+konfigurasi,lr=5e-06 batch=32 dropout=0.2 wd=0.1 warmup=0 epoch=10 ls=0.1
+lr,5e-06
+batch,32
+dropout,0.2
+weight_decay,0.1
+warmup,0.0
+max_epoch,10
+label_smoothing,0.1
+beku,0
+llrd,1.0
+epoch_dilatih,10
+aturan_berhenti,dilatih tepat 10 epoch dengan jadwal learning rate 10 epoch
+f1_dasar,0.6835012980849988
+f1_epoch_dipilih,0.6901756965549795
+kenaikan_loss_val,0.0029185831546784113

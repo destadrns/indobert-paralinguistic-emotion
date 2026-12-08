@@ -1,0 +1,6 @@
+label_asli,Anger,Fear,Happy,Love,Sadness
+Anger,57.2,21.4,1.0,0.8,19.6
+Fear,16.0,49.4,2.7,0.5,31.4
+Happy,0.0,1.5,78.4,18.8,1.4
+Love,0.3,0.1,19.5,79.7,0.4
+Sadness,9.0,16.4,2.0,0.0,72.7

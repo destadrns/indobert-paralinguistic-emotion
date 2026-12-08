@@ -1,0 +1,5 @@
+pasangan_emosi,jumlah_kelompok,sentimen
+Anger – Fear,10,Negative
+Anger – Sadness,6,Negative
+Fear – Sadness,6,Negative
+Happy – Love,3,Positive

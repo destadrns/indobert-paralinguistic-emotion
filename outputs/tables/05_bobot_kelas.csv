@@ -1,0 +1,6 @@
+emosi,rata_jumlah_latih,bobot_min,bobot_maks,rata_bobot
+Anger,479.8,1.5817,1.585,1.5825
+Fear,641.8,1.1826,1.1844,1.183
+Happy,1260.0,0.6025,0.6027,0.6026
+Love,571.2,1.3273,1.3299,1.3293
+Sadness,843.6,0.8995,0.9006,0.9

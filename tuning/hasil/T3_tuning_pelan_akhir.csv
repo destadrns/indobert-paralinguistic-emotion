@@ -1,0 +1,17 @@
+komponen,nilai
+perlakuan,dasar
+konfigurasi,lr=2e-05 batch=16 dropout=0.1 wd=0.1 warmup=0 epoch=5
+lr,2e-05
+batch,16
+dropout,0.1
+weight_decay,0.1
+warmup,0.0
+max_epoch,5
+label_smoothing,0.0
+beku,0
+llrd,1.0
+aturan_berhenti,"early stopping loss validasi, patience 1 (hasil notebook T1)"
+f1_dasar,0.6835012980849988
+f1_kandidat_terbaik,0.6921540464271171
+kandidat_terbaik,lr1e-5_batch32
+ganti,False

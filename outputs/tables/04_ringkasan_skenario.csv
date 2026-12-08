@@ -1,0 +1,8 @@
+skenario,jumlah_run,rata_macro_f1_uji,sd_macro_f1_uji,rata_akurasi_uji,sd_akurasi_uji,rata_loss_val_akhir
+baseline,10,0.6677,0.0126,0.6973,0.0128,0.771
+paralinguistik,10,0.679,0.0115,0.7055,0.0121,0.7537
+hanya_kapital,10,0.6777,0.012,0.7044,0.0126,0.7545
+hanya_seru,10,0.667,0.0132,0.6968,0.0133,0.7712
+hanya_seru_tumpuk,10,0.6682,0.0124,0.697,0.0129,0.7714
+hanya_tanya,10,0.6663,0.0137,0.6962,0.0142,0.7721
+hanya_ulang,10,0.6659,0.0129,0.6957,0.0129,0.7702

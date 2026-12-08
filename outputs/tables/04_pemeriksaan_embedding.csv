@@ -1,0 +1,10 @@
+pemeriksaan,nilai
+ukuran_kosakata_baseline,30521
+ukuran_kosakata_penanda,30526
+config_vocab_size_sebelum_resize,50000
+config_vocab_size_setelah_resize,30526
+baris_embedding_sebelum_resize,50000
+id_token_penanda,"[KAPITAL] = 30521, [SERU] = 30522, [SERU_TUMPUK] = 30523, [TANYA] = 30524, [ULANG] = 30525"
+baris_embedding_setelah_resize,30526
+baris_token_penanda_sama_sebelum_sesudah,True
+embedding_ikut_dilatih,True

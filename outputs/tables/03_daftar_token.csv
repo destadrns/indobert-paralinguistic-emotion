@@ -1,0 +1,6 @@
+Sinyal,Token,Posisi penyisipan,Pola regex
+Kata kapital penuh,[KAPITAL],sebelum setiap kata yang cocok,"\b[A-Z]{4,}\b"
+Tanda seru tunggal,[SERU],"sebelum setiap ""!"" yang tidak bersebelahan dengan ""!"" lain",(?<!!)!(?!!)
+Tanda seru bertumpuk,[SERU_TUMPUK],sebelum setiap deretan,"!{2,}"
+Tanda tanya tunggal,[TANYA],"sebelum setiap ""?"" yang tidak bersebelahan dengan ""?"" lain",(?<!\?)\?(?!\?)
+Huruf berulang,[ULANG],sebelum setiap potongan teks (dipisah spasi) yang mengandung pola,"([A-Za-z])\1{2,}"
